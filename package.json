@@ -1,0 +1,23 @@
+{
+  "name": "simple-math-mcp-server",
+  "version": "1.0.0",
+  "description": "A simple MCP server that adds two numbers",
+  "type": "module",
+  "bin": {
+    "simple-math-mcp-server": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js",
+    "dev": "tsc && node build/index.js"
+  },
+  "files": [
+    "build"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "typescript": "^5.9.2"
+  }
+}
